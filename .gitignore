@@ -1,0 +1,43 @@
+# Virtual Environments
+venv/
+venv312/
+env/
+.venv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+temp_uploads/
+*.tmp
+*.log
+
+# Large Model Files (optional - uncomment if models are huge)
+# models/**/*.pth
+# models/**/*.safetensors
+# models/**/*.bin
+
+# Dataset (optional - uncomment if you don't want to track)
+dataset/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
